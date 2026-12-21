@@ -63,6 +63,12 @@ Setup inside VM is not supported at this point.
 :::
 ::::
 
+:::{tip}
+To keep your current kernel, deploy with `make deploy -- -e install_nyx_kernel=false`.
+
+kAFL then traces Intel PT through `perf` and receives hypercalls through the KVM VMware backdoor. Only targets whose agent uses that backdoor work in this mode, currently `linux-user/fs_fuzzer`.
+:::
+
 ## 2. Cloning the sources
 
 First clone the sources from the main kAFL repository on Github, and move into the directory

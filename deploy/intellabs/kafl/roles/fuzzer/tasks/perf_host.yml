@@ -1,0 +1,57 @@
+# Stock kernel mode (install_nyx_kernel: false): QEMU-Nyx traces Intel PT
+# through perf and receives hypercalls through the KVM VMware backdoor.
+
+- name: Enable the KVM VMware backdoor at module load
+  ansible.builtin.copy:
+    dest: /etc/modprobe.d/kafl.conf
+    content: "options kvm enable_vmware_backdoor=y\n"
+    mode: '0644'
+  become: true
+
+- name: Allow perf to trace kernel and guest execution
+  ansible.builtin.copy:
+    dest: /etc/sysctl.d/90-kafl.conf
+    content: "kernel.perf_event_paranoid = 1\n"
+    mode: '0644'
+  become: true
+  register: perf_paranoid
+
+- name: Apply perf_event_paranoid
+  ansible.builtin.command: sysctl -p /etc/sysctl.d/90-kafl.conf
+  become: true
+  changed_when: true
+  when: perf_paranoid.changed
+
+- name: Check the KVM VMware backdoor
+  ansible.builtin.command: cat /sys/module/kvm/parameters/enable_vmware_backdoor
+  register: vmware_backdoor
+  changed_when: false
+  failed_when: false
+  check_mode: false
+
+# fails while a VM is running: the summary below then asks for a reboot
+- name: Reload KVM to enable the VMware backdoor
+  ansible.builtin.shell: modprobe -r kvm_intel kvm && modprobe kvm_intel
+  become: true
+  changed_when: true
+  failed_when: false
+  when: vmware_backdoor.stdout != 'Y'
+
+- name: Check the KVM VMware backdoor again
+  ansible.builtin.command: cat /sys/module/kvm/parameters/enable_vmware_backdoor
+  register: vmware_backdoor
+  changed_when: false
+  failed_when: false
+  check_mode: false
+
+- name: Check for the perf CR3 filter kernel patch
+  ansible.builtin.stat:
+    path: /sys/bus/event_source/devices/intel_pt/format/cr3_filter
+  register: perf_cr3_filter
+
+- name: Report the Intel PT setup
+  ansible.builtin.debug:
+    msg:
+      - "Intel PT backend: perf"
+      - "CR3 filtering: {{ 'hardware (kernel has the cr3_filter patch)' if perf_cr3_filter.stat.exists else 'software (libxdc)' }}"
+      - "KVM VMware backdoor: {{ 'enabled' if vmware_backdoor.stdout == 'Y' else 'NOT enabled, stop your VMs and reload the kvm modules, or reboot' }}"

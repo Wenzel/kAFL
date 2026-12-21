@@ -17,6 +17,9 @@ This is the list system level modifications made by the Ansible playbook when in
   - install (`5.10.73`)
   - update _GRUB_
   - reboot
+- with `-e install_nyx_kernel=false`, the kernel is left alone, and instead:
+  - `/etc/modprobe.d/kafl.conf` enables the KVM VMware backdoor (`enable_vmware_backdoor=y`), and the `kvm` modules are reloaded
+  - `/etc/sysctl.d/90-kafl.conf` sets `kernel.perf_event_paranoid=1`
 
 ::::{tab-set}
 :::{tab-item} Local setup
@@ -85,6 +88,7 @@ They can be toggled or skipped with the [`--tags`](https://docs.ansible.com/ansi
 | `fuzzer`                    | Selects the [fuzzer](https://github.com/IntelLabs/kafl.fuzzer) tasks                                                                         |
 | `hardware_check`            | Selects the hardware/kernel requirements checking tasks. Introduced to be skipped on the CI runs.                                            |
 | `kvm_device`                | Selects the tasks related to fixing permissions on the KVM node device. Introduced to be skipped on the CI runs.                             |
+| `perf_host`                 | Selects the host configuration tasks of the stock kernel mode (`install_nyx_kernel=false`): KVM VMware backdoor and `perf_event_paranoid`.   |
 | `reboot_kernel`             | Selects the task responsible for rebooting the remote node after kernel installation. Introduced to be skipped on the CI runs.               |
 | `update_grub`               | Selects the tasks related to GRUB entry update after kernel installation. Introduced to be skipped on the CI runs.                           |
 | `build`                     | Selects all tasks where a component can be rebuild (`QEMU`, `libxdc`, etc ...). Developer oriented tag.                                      |

@@ -4,11 +4,13 @@ workspace_root: "{{ install.workspace_root | default(workspace_default) }}"
 kafl_install_root: "{{ workspace_root }}/kafl"
 
 install_nyx_packer: false
+# false: keep the running kernel, trace Intel PT through perf (see perf_host.yml)
+install_nyx_kernel: true
 
 libxdc_root: "{{ kafl_install_root }}/libxdc"
 capstone_root: "{{ kafl_install_root }}/capstone"
 
-fuzzer_url: "https://github.com/IntelLabs/kafl.fuzzer"
+fuzzer_url: "https://github.com/Wenzel/kafl.fuzzer"
 fuzzer_root: "{{ kafl_install_root }}/fuzzer"
-fuzzer_revision: "v0.6.2"
+fuzzer_revision: "master"
 fuzzer_venv_root: "{{ kafl_install_root }}/.venv"

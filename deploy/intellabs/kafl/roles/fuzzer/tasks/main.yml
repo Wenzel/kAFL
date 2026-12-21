@@ -37,3 +37,9 @@
 
 - name: Import post_tasks
   ansible.builtin.import_tasks: post_tasks.yml
+
+- name: Configure the host for Intel PT through perf
+  ansible.builtin.import_tasks: perf_host.yml
+  when: not install_nyx_kernel | bool
+  tags:
+    - perf_host
