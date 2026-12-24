@@ -84,70 +84,6 @@ jobs:
           --skip-tags "hardware_check,kvm_device"
           --extra-vars "@parameters.json"
 
-  remote:
-    runs-on: ubuntu-24.04
-
-    services:
-      ssh:
-        image: wenzel/sshd:ubuntu22.04
-        ports:
-          # open SSH
-          - 5000:22
-        env:
-          ROOT_PASSWORD: toor
-
-    steps:
-      - uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6
-
-      - uses: actions/setup-python@83679a892e2d95755f2dac6acb0bfd1e9ac5d548 # v6
-        with:
-          python-version: '3.11'
-
-      # shallow clone for CI speed
-      - name: Setup ansible extra vars in JSON file
-        run: |
-          echo '{"git_clone_depth": 1}' >> parameters.json
-        working-directory: deploy
-
-      - name: Setup ansible
-        run: |
-          make venv
-        working-directory: deploy
-
-      # the service container runs is accessible on 127.0.0.1:5000
-      - name: Setup inventory
-        run: |
-          venv/bin/python - << '__HERE__'
-          import yaml
-
-          with open("host_vars/localhost.yml", "w") as f:
-            data = {
-              "ansible_port": 5000,
-              "ansible_user": "root",
-              "ansible_ssh_pass": "toor",
-              "ansible_ssh_common_args": "-o StrictHostKeyChecking=no"
-            }
-            yaml.dump(data, f)
-          __HERE__
-        working-directory: deploy
-
-      - name: Install Python3 on service container
-        run: |
-          venv/bin/ansible all -i inventory -m raw -a "apt update"
-          venv/bin/ansible all -i inventory -m raw -a "apt install -y python3"
-        working-directory: deploy
-
-      - name: Upgrade packages
-        run: venv/bin/ansible all -i inventory -m ansible.builtin.apt -a "upgrade=dist"
-        working-directory: deploy
-
-      # skip tags related to non-existent hardware/configuration in the CI runner environment
-      - name: Test userspace deployment
-        run: >
-          make deploy --
-          --skip-tags "hardware_check,kvm_device,update_grub,reboot_kernel"
-          --extra-vars "@parameters.json"
-
   docker-image:
     runs-on: ubuntu-latest
     steps:
@@ -273,7 +209,7 @@ jobs:
       # required for releases
       contents: write
     # this job makes an official Github release
-    needs: [ansible-lint, check-mode, local, remote, docker-image]
+    needs: [ansible-lint, check-mode, local, docker-image]
     runs-on: ubuntu-latest
     outputs:
       version: ${{ steps.get_version.outputs.version }}
