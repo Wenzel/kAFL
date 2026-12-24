@@ -9,18 +9,11 @@
   become: true
 
 - name: Allow perf to trace kernel and guest execution
-  ansible.builtin.copy:
-    dest: /etc/sysctl.d/90-kafl.conf
-    content: "kernel.perf_event_paranoid = 1\n"
-    mode: '0644'
+  ansible.posix.sysctl:
+    name: kernel.perf_event_paranoid
+    value: '1'
+    sysctl_file: /etc/sysctl.d/90-kafl.conf
   become: true
-  register: perf_paranoid
-
-- name: Apply perf_event_paranoid
-  ansible.builtin.command: sysctl -p /etc/sysctl.d/90-kafl.conf
-  become: true
-  changed_when: true
-  when: perf_paranoid.changed
 
 - name: Check the KVM VMware backdoor
   ansible.builtin.command: cat /sys/module/kvm/parameters/enable_vmware_backdoor
