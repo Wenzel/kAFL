@@ -1,17 +1,17 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html class="no-js" lang="en" data-content_root="./">
   <head><meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <meta name="color-scheme" content="light dark"><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="next" title="Introduction" href="tutorials/introduction.html" />
 
-    <meta name="generator" content="sphinx-5.1.0, furo 2022.06.21"/>
+    <!-- Generated with Sphinx 7.2.6 and Furo 2023.09.10 -->
         <title>kAFL</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?digest=40978830699223671f4072448e654b5958f38b89" />
-    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="_static/design-style.b7bb847fb20b106c3d81b95245e65545.min.css" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?digest=30d1aed668e5c3a91c3e3bf6a60b675221979f0e" />
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=135e06be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css?v=0a3b3ea7" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=36a5483c" />
     
     
 
@@ -151,7 +151,7 @@
   <span class="sidebar-brand-text">kAFL</span>
   
 </a><form class="sidebar-search-container" method="get" action="search.html" role="search">
-  <input class="sidebar-search" placeholder=Search name="q" aria-label="Search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
   <input type="hidden" name="check_keywords" value="yes">
   <input type="hidden" name="area" value="default">
 </form>
@@ -160,12 +160,59 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="tutorials/introduction.html">Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="tutorials/installation.html">Installation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/fuzzing_linux_kernel.html">Fuzzing the Linux Kernel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/concepts.html">Concepts</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="tutorials/linux/index.html">Linux Target</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Linux Target</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="tutorials/linux/dvkm/index.html">DVKM</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of DVKM</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/linux/dvkm/target.html">1 - Target analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/linux/dvkm/workflow.html">2 - kAFL workflow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/linux/dvkm/agent.html">3 - Building the agent</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/linux/dvkm/fuzzing.html">4 - Fuzzing campaign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/linux/dvkm/results.html">5 - Exploring campaign results</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/linux/dvkm/improvements.html">6 - Improvements: KASAN</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/linux/fuzzing_linux_kernel.html">Linux Kernel target</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="tutorials/windows/index.html">Windows Target</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Windows Target</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="tutorials/windows/driver/index.html">Driver</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of Driver</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/driver/target.html">Target analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/windows_template.html">Windows VM Template</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/driver/target_setup.html">Provision the guest VM</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/driver/campaign.html">Fuzzing Campaign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/driver/crash.html">Crash Analysis</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="tutorials/windows/userspace/index.html">Userspace</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of Userspace</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/userspace/target.html">Target analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/windows_template.html">Windows VM Template</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/userspace/target_setup.html">Provision the guest VM</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/userspace/campaign.html">Fuzzing Campaign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tutorials/windows/userspace/improvements.html">Improvments</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">How-to guides</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="how_to/github_actions.html">Github Actions CI/CD</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Reference</span></p>
 <ul>
+<li class="toctree-l1"><a class="reference internal" href="reference/fuzzer_configuration.html">Fuzzer Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="reference/deployment.html">Deployment</a></li>
 <li class="toctree-l1"><a class="reference internal" href="reference/hypercall_api.html">kAFL/Nyx Hypercall API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/workdir_layout.html">kAFL Workdir</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference/user_interface.html">kAFL User Interface</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Context</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="context/research_papers.html">Research Papers</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Development</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="dev/documentation.html">Building the documentation</a></li>
 </ul>
 
 </div>
@@ -186,7 +233,7 @@
         </a>
         <div class="content-icon-container">
           <div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/Wenzel/kAFL/edit/docs/docs/source/index.md" title="Edit this page">
+  <a class="muted-link" href="https://github.com/IntelLabs/kAFL/edit/docs/docs/source/index.md" title="Edit this page">
     <svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
       <path d="M4 20h4l10.5 -10.5a1.5 1.5 0 0 0 -4 -4l-10.5 10.5v4" />
@@ -209,12 +256,12 @@
         </div>
         <article role="main">
           <section id="kafl-s-documentation">
-<h1>📗 kAFL’s Documentation<a class="headerlink" href="#kafl-s-documentation" title="Permalink to this heading">#</a></h1>
+<h1>📗 kAFL’s Documentation<a class="headerlink" href="#kafl-s-documentation" title="Link to this heading">#</a></h1>
 <p><em>kAFL</em>/<em>Nyx</em> is a fast guided fuzzer for the x86 VM. It is great for anything that
 executes as <em>QEMU</em>/<em>KVM</em> guest, in particular x86 firmware, kernels and full-blown
 operating systems.</p>
 <section id="features">
-<h2>Features<a class="headerlink" href="#features" title="Permalink to this heading">#</a></h2>
+<h2>Features<a class="headerlink" href="#features" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p><em>kAFL</em>/<em>Nyx</em> uses <a class="reference external" href="https://www.intel.com/content/www/us/en/virtualization/virtualization-technology/intel-virtualization-technology.html"><em>Intel VT</em></a>, <a class="reference external" href="https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/page-modification-logging-vmm-white-paper.pdf"><em>Intel PML</em></a> and <em>Intel PT</em> to achieve efficient execution, snapshot reset and coverage feedback for greybox or whitebox fuzzing scenarios. It allows to run many x86 FW and OS kernels with any desired toolchain and minimal code
 modifications.</p></li>
@@ -224,7 +271,7 @@ modifications.</p></li>
 <p>For details on Redqueen, Grimoire, <a class="reference external" href="https://github.com/RUB-SysSec/ijon"><em>IJON</em></a>, Nyx, please visit <a class="reference external" href="https://nyx-fuzz.com">nyx-fuzz.com</a>.</p>
 </section>
 <section id="components">
-<h2>Components<a class="headerlink" href="#components" title="Permalink to this heading">#</a></h2>
+<h2>Components<a class="headerlink" href="#components" title="Link to this heading">#</a></h2>
 <p>The project is structured around multiple components:</p>
 <ul class="simple">
 <li><p><a class="reference external" href="https://github.com/IntelLabs/kAFL"><code class="docutils literal notranslate"><span class="pre">IntelLabs/kAFL</span></code></a>: The main repository which organises all subcomponents</p></li>
@@ -233,10 +280,11 @@ modifications.</p></li>
 <li><p><a class="reference external" href="https://github.com/IntelLabs/kafl.qemu"><code class="docutils literal notranslate"><span class="pre">IntelLabs/kafl.qemu</span></code></a>: Modified QEMU with fast-snapshots support</p></li>
 <li><p><a class="reference external" href="https://github.com/IntelLabs/kafl.libxdc"><code class="docutils literal notranslate"><span class="pre">IntelLabs/kafl.libxdc</span></code></a>: Fast Intel PT decoding library</p></li>
 <li><p><a class="reference external" href="https://github.com/IntelLabs/kafl.targets"><code class="docutils literal notranslate"><span class="pre">IntelLabs/kafl.targets</span></code></a>: Example kAFL targets</p></li>
+<li><p><a class="reference external" href="https://github.com/IntelLabs/kafl.actions"><code class="docutils literal notranslate"><span class="pre">IntelLabs/kafl.actions</span></code></a>: Github Action for CI/CD integration</p></li>
 </ul>
 </section>
 <section id="contents">
-<h2>Contents<a class="headerlink" href="#contents" title="Permalink to this heading">#</a></h2>
+<h2>Contents<a class="headerlink" href="#contents" title="Link to this heading">#</a></h2>
 <div class="toctree-wrapper compound">
 <p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
 <ul>
@@ -247,14 +295,35 @@ modifications.</p></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/installation.html#deploying-kafl-make-deploy">3. Deploying kAFL : <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">deploy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/installation.html#setting-kafl-environment-make-env">4. Setting kAFL environment : <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">env</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="tutorials/installation.html#verify-the-installation">5. Verify the installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/installation.html#on-to-the-next-steps">6. On to the next steps !</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/fuzzing_linux_kernel.html">Fuzzing the Linux Kernel</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/fuzzing_linux_kernel.html#download-patched-linux-kernel-or-port-to-your-preferred-kernel">1. Download patched Linux kernel (or port to your preferred kernel)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/fuzzing_linux_kernel.html#configure-and-build-target-kernel">2. Configure and build target kernel</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/fuzzing_linux_kernel.html#start-fuzzing">3. Start fuzzing!</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/fuzzing_linux_kernel.html#next-steps">4. Next steps..</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tutorials/fuzzing_linux_kernel.html#known-issues">5. Known Issues</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/concepts.html">Concepts</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/concepts.html#kafl-agent">kAFL Agent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/concepts.html#pick-a-target">Pick a Target !</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/linux/index.html">Linux Target</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/linux/dvkm/index.html">DVKM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/linux/fuzzing_linux_kernel.html">Linux Kernel target</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/windows/index.html">Windows Target</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/windows/driver/index.html">Driver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/windows/userspace/index.html">Userspace</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">How-to guides</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="how_to/github_actions.html">Github Actions CI/CD</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="how_to/github_actions.html#deploying-the-kernel">1 - Deploying the kernel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to/github_actions.html#setting-up-docker">2 - Setting up Docker</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to/github_actions.html#setup-the-github-actions-runner">3 - Setup the Github Actions Runner</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to/github_actions.html#using-kafl-actions">4 - Using <code class="docutils literal notranslate"><span class="pre">kafl.actions</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to/github_actions.html#references">References</a></li>
 </ul>
 </li>
 </ul>
@@ -262,6 +331,12 @@ modifications.</p></li>
 <div class="toctree-wrapper compound">
 <p class="caption" role="heading"><span class="caption-text">Reference</span></p>
 <ul>
+<li class="toctree-l1"><a class="reference internal" href="reference/fuzzer_configuration.html">Fuzzer Configuration</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/fuzzer_configuration.html#configuration-sources-and-precedence">Configuration sources and precedence</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/fuzzer_configuration.html#overriding-settings-from-environment-variables">Overriding settings from environment variables</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/fuzzer_configuration.html#configuration-keys">Configuration keys</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="reference/deployment.html">Deployment</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="reference/deployment.html#system-modifications">System modifications</a></li>
 <li class="toctree-l2"><a class="reference internal" href="reference/deployment.html#makefile-targets">Makefile targets</a></li>
@@ -272,9 +347,33 @@ modifications.</p></li>
 <li class="toctree-l1"><a class="reference internal" href="reference/hypercall_api.html">kAFL/Nyx Hypercall API</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="reference/hypercall_api.html#essential-hypercalls">Essential hypercalls</a></li>
 <li class="toctree-l2"><a class="reference internal" href="reference/hypercall_api.html#further-optional-hypercalls">Further optional hypercalls</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/hypercall_api.html#utility-functions">Utility functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="reference/hypercall_api.html#untested-and-not-fully-integrated">Untested and not fully integrated</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/hypercall_api.html#deprecated">Deprecated</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="reference/workdir_layout.html">kAFL Workdir</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/workdir_layout.html#usage-conventions">Usage Conventions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/workdir_layout.html#configuration-options">Configuration Options</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/workdir_layout.html#detailed-content">Detailed Content</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="reference/user_interface.html">kAFL User Interface</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reference/user_interface.html#kafl-gui">kAFL GUI</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Context</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="context/research_papers.html">Research Papers</a></li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Development</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="dev/documentation.html">Building the documentation</a></li>
 </ul>
 </div>
 </section>
@@ -292,14 +391,14 @@ modifications.</p></li>
                 </div>
                 <div class="title">Introduction</div>
               </div>
-              <svg><use href="#svg-arrow-right"></use></svg>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
           
         </div>
         <div class="bottom-of-page">
           <div class="left-details">
             <div class="copyright">
-                Copyright &#169; 2022, Steffen Schulz
+                Copyright &#169; 2022, Steffen Schulz - Mathieu Tarral
             </div>
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -308,7 +407,7 @@ modifications.</p></li>
           </div>
           <div class="right-details">
             <div class="icons">
-              <a class="muted-link " href="https://github.com/Wenzel/kAFL" aria-label="GitHub">
+              <a class="muted-link " href="https://github.com/IntelLabs/kAFL" aria-label="GitHub">
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
                 </svg>
@@ -326,7 +425,7 @@ modifications.</p></li>
       <div class="toc-sticky toc-scroll">
         <div class="toc-title-container">
           <span class="toc-title">
-            Contents
+            On this page
           </span>
         </div>
         <div class="toc-tree-container">
@@ -349,16 +448,12 @@ modifications.</p></li>
       
     </aside>
   </div>
-</div><script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
-    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="_static/doctools.js"></script>
-    <script src="_static/scripts/furo.js"></script>
-    <script src="_static/clipboard.min.js"></script>
-    <script src="_static/copybutton.js"></script>
-    <script src="_static/design-tabs.js"></script>
-    <script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
-    <script>mermaid.initialize({startOnLoad:true});</script>
+</div><script src="_static/documentation_options.js?v=980fab2a"></script>
+    <script src="_static/doctools.js?v=888ff710"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/furo.js?v=32e29ea5"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/design-tabs.js?v=36754332"></script>
     </body>
 </html>

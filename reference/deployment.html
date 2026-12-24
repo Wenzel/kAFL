@@ -1,17 +1,17 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html class="no-js" lang="en" data-content_root="../">
   <head><meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <meta name="color-scheme" content="light dark"><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
-<link rel="index" title="Index" href="../genindex.html" /><link rel="search" title="Search" href="../search.html" /><link rel="next" title="kAFL/Nyx Hypercall API" href="hypercall_api.html" /><link rel="prev" title="Fuzzing the Linux Kernel" href="../tutorials/fuzzing_linux_kernel.html" />
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html" /><link rel="search" title="Search" href="../search.html" /><link rel="next" title="kAFL/Nyx Hypercall API" href="hypercall_api.html" /><link rel="prev" title="Fuzzer Configuration" href="fuzzer_configuration.html" />
 
-    <meta name="generator" content="sphinx-5.1.0, furo 2022.06.21"/>
+    <!-- Generated with Sphinx 7.2.6 and Furo 2023.09.10 -->
         <title>Deployment - kAFL</title>
-      <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?digest=40978830699223671f4072448e654b5958f38b89" />
-    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/design-style.b7bb847fb20b106c3d81b95245e65545.min.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?digest=30d1aed668e5c3a91c3e3bf6a60b675221979f0e" />
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=135e06be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css?v=0a3b3ea7" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=36a5483c" />
     
     
 
@@ -151,7 +151,7 @@
   <span class="sidebar-brand-text">kAFL</span>
   
 </a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
-  <input class="sidebar-search" placeholder=Search name="q" aria-label="Search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
   <input type="hidden" name="check_keywords" value="yes">
   <input type="hidden" name="area" value="default">
 </form>
@@ -160,12 +160,59 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/introduction.html">Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../tutorials/installation.html">Installation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../tutorials/fuzzing_linux_kernel.html">Fuzzing the Linux Kernel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/concepts.html">Concepts</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../tutorials/linux/index.html">Linux Target</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Linux Target</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../tutorials/linux/dvkm/index.html">DVKM</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of DVKM</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/linux/dvkm/target.html">1 - Target analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/linux/dvkm/workflow.html">2 - kAFL workflow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/linux/dvkm/agent.html">3 - Building the agent</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/linux/dvkm/fuzzing.html">4 - Fuzzing campaign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/linux/dvkm/results.html">5 - Exploring campaign results</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/linux/dvkm/improvements.html">6 - Improvements: KASAN</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../tutorials/linux/fuzzing_linux_kernel.html">Linux Kernel target</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../tutorials/windows/index.html">Windows Target</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of Windows Target</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../tutorials/windows/driver/index.html">Driver</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of Driver</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/driver/target.html">Target analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/windows_template.html">Windows VM Template</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/driver/target_setup.html">Provision the guest VM</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/driver/campaign.html">Fuzzing Campaign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/driver/crash.html">Crash Analysis</a></li>
+</ul>
+</li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../tutorials/windows/userspace/index.html">Userspace</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of Userspace</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/userspace/target.html">Target analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/windows_template.html">Windows VM Template</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/userspace/target_setup.html">Provision the guest VM</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/userspace/campaign.html">Fuzzing Campaign</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../tutorials/windows/userspace/improvements.html">Improvments</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">How-to guides</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/github_actions.html">Github Actions CI/CD</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Reference</span></p>
 <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="fuzzer_configuration.html">Fuzzer Configuration</a></li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Deployment</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hypercall_api.html">kAFL/Nyx Hypercall API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="workdir_layout.html">kAFL Workdir</a></li>
+<li class="toctree-l1"><a class="reference internal" href="user_interface.html">kAFL User Interface</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Context</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../context/research_papers.html">Research Papers</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Development</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../dev/documentation.html">Building the documentation</a></li>
 </ul>
 
 </div>
@@ -186,7 +233,7 @@
         </a>
         <div class="content-icon-container">
           <div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/Wenzel/kAFL/edit/docs/docs/source/reference/deployment.md" title="Edit this page">
+  <a class="muted-link" href="https://github.com/IntelLabs/kAFL/edit/docs/docs/source/reference/deployment.md" title="Edit this page">
     <svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
       <path d="M4 20h4l10.5 -10.5a1.5 1.5 0 0 0 -4 -4l-10.5 10.5v4" />
@@ -209,7 +256,7 @@
         </div>
         <article role="main">
           <section id="deployment">
-<h1>Deployment<a class="headerlink" href="#deployment" title="Permalink to this heading">#</a></h1>
+<h1>Deployment<a class="headerlink" href="#deployment" title="Link to this heading">#</a></h1>
 <p>kAFL’s deployment system (<em>or installation</em>) is built around <a class="reference external" href="https://www.ansible.com/">Ansible</a>, an IT automation framework
 useful for deploying Cloud services and provisioning virtual machines.</p>
 <div class="admonition note">
@@ -217,7 +264,7 @@ useful for deploying Cloud services and provisioning virtual machines.</p>
 <p>As a user, you are only expected to update the Ansible <a class="reference external" href="https://github.com/IntelLabs/kAFL/blob/master/deploy/inventory">🗋 <code class="docutils literal notranslate"><span class="pre">deploy/inventory</span></code></a> if you want to perform a remote deployment. See Ansible’s <a class="reference external" href="https://docs.ansible.com/ansible/latest/user_guide/intro_inventory.html">inventory documentation</a>.</p>
 </div>
 <section id="system-modifications">
-<h2>System modifications<a class="headerlink" href="#system-modifications" title="Permalink to this heading">#</a></h2>
+<h2>System modifications<a class="headerlink" href="#system-modifications" title="Link to this heading">#</a></h2>
 <p>This is the list system level modifications made by the Ansible playbook when installing <em>kAFL</em>:</p>
 <ul class="simple">
 <li><p>checking for KVM’s compatibility with kAFL. If necessary, setup a new kernel:</p>
@@ -228,12 +275,31 @@ useful for deploying Cloud services and provisioning virtual machines.</p>
 <li><p>reboot</p></li>
 </ul>
 </li>
+<li><p>with <code class="docutils literal notranslate"><span class="pre">-e</span> <span class="pre">install_nyx_kernel=false</span></code>, the kernel is left alone, and instead:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">/etc/modprobe.d/kafl.conf</span></code> enables the KVM VMware backdoor (<code class="docutils literal notranslate"><span class="pre">enable_vmware_backdoor=y</span></code>), and the <code class="docutils literal notranslate"><span class="pre">kvm</span></code> modules are reloaded</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">/etc/sysctl.d/90-kafl.conf</span></code> sets <code class="docutils literal notranslate"><span class="pre">kernel.perf_event_paranoid=1</span></code></p></li>
+</ul>
+</li>
+</ul>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+</input><label class="sd-tab-label" for="sd-tab-item-0">
+Local setup</label><div class="sd-tab-content docutils">
+<ul class="simple">
 <li><p>ensure current user is in <code class="docutils literal notranslate"><span class="pre">kvm</span></code> group</p></li>
 <li><p>ensure <code class="docutils literal notranslate"><span class="pre">/dev/kvm</span></code> device has permissions for the <code class="docutils literal notranslate"><span class="pre">kvm</span></code> group</p></li>
 </ul>
+</div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+</input><label class="sd-tab-label" for="sd-tab-item-1">
+Docker image</label><div class="sd-tab-content docutils">
+<p>Nothing else !</p>
+</div>
+</div>
 </section>
 <section id="makefile-targets">
-<h2>Makefile targets<a class="headerlink" href="#makefile-targets" title="Permalink to this heading">#</a></h2>
+<h2>Makefile targets<a class="headerlink" href="#makefile-targets" title="Link to this heading">#</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -272,27 +338,27 @@ useful for deploying Cloud services and provisioning virtual machines.</p>
 <p>These arguments will be passed to the underlying <em>Ansible</em> command line.</p>
 <p>Example:</p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># toggle Ansible 3rd level verbosity</span>
-make deploy -- -vvv
-<span class="c1"># toggle the &#39;kernel&#39; Ansible tag</span>
-make deploy -- --tags kernel
+make<span class="w"> </span>deploy<span class="w"> </span>--<span class="w"> </span>-vvv
+<span class="c1"># toggle the 'kernel' Ansible tag</span>
+make<span class="w"> </span>deploy<span class="w"> </span>--<span class="w"> </span>--tags<span class="w"> </span>kernel
 <span class="c1"># skip the hardware_check Ansible tag</span>
-make deploy -- --skip-tags hardare_check
+make<span class="w"> </span>deploy<span class="w"> </span>--<span class="w"> </span>--skip-tags<span class="w"> </span>hardare_check
 </pre></div>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Since we use a <a class="reference external" href="https://stackoverflow.com/a/14061796/3017219">Makefile hack</a> to convert additional targets as <code class="docutils literal notranslate"><span class="pre">EXTRA_ARGS</span></code>, it’s not possible to use keyword arguments, or pass a quoted string:</p>
 <p>Example:</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># doesn&#39;t work</span>
-make deploy -- --extra-vars <span class="nv">ansible_connection</span><span class="o">=</span><span class="nb">local</span>
-make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot;: &quot;local&quot;}&#39;</span>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># doesn't work</span>
+make<span class="w"> </span>deploy<span class="w"> </span>--<span class="w"> </span>--extra-vars<span class="w"> </span><span class="nv">ansible_connection</span><span class="o">=</span><span class="nb">local</span>
+make<span class="w"> </span>deploy<span class="w"> </span>--<span class="w"> </span>--extra-vars<span class="w"> </span><span class="s1">'{"ansible_connection": "local"}'</span>
 </pre></div>
 </div>
 </div>
 </div>
 </section>
 <section id="ansible-tags">
-<h2>Ansible tags<a class="headerlink" href="#ansible-tags" title="Permalink to this heading">#</a></h2>
+<h2>Ansible tags<a class="headerlink" href="#ansible-tags" title="Link to this heading">#</a></h2>
 <p>A set of <a class="reference external" href="https://docs.ansible.com/ansible/latest/user_guide/playbooks_tags.html"><em>Ansible</em> tags</a> are available to have fine grained control on the playbook’s execution.</p>
 <p>They can be toggled or skipped with the <a class="reference external" href="https://docs.ansible.com/ansible/latest/cli/ansible-playbook.html#cmdoption-ansible-playbook-2"><code class="docutils literal notranslate"><span class="pre">--tags</span></code></a> and <a class="reference external" href="https://docs.ansible.com/ansible/latest/cli/ansible-playbook.html#cmdoption-ansible-playbook-skip-tags"><code class="docutils literal notranslate"><span class="pre">--skip-tags</span></code></a> <em>Ansible</em> command line parameters, and directly added from the makefile target via <code class="docutils literal notranslate"><span class="pre">EXTRA_ARGS</span></code> feature (described previously).</p>
 <div class="table-wrapper colwidths-auto docutils container">
@@ -327,17 +393,26 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">kvm_device</span></code></p></td>
 <td><p>Selects the tasks related to fixing permissions on the KVM node device. Introduced to be skipped on the CI runs.</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">reboot_kernel</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">perf_host</span></code></p></td>
+<td><p>Selects the host configuration tasks of the stock kernel mode (<code class="docutils literal notranslate"><span class="pre">install_nyx_kernel=false</span></code>): KVM VMware backdoor and <code class="docutils literal notranslate"><span class="pre">perf_event_paranoid</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">reboot_kernel</span></code></p></td>
 <td><p>Selects the task responsible for rebooting the remote node after kernel installation. Introduced to be skipped on the CI runs.</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">update_grub</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">update_grub</span></code></p></td>
 <td><p>Selects the tasks related to GRUB entry update after kernel installation. Introduced to be skipped on the CI runs.</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">build</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">build</span></code></p></td>
 <td><p>Selects all tasks where a component can be rebuild (<code class="docutils literal notranslate"><span class="pre">QEMU</span></code>, <code class="docutils literal notranslate"><span class="pre">libxdc</span></code>, etc …). Developer oriented tag.</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">clone</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">clone</span></code></p></td>
 <td><p>Selects all tasks where a repository is cloned. Developer oriented tag.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">examples-template-windows</span></code></p></td>
+<td><p>Installs the required tooling to build the Windows template and run the examples. (Packer, Vagrant, agrant-plugins, qemu-bridge-helper, …)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">examples-dvkm</span></code></p></td>
+<td><p>Installs the required packages and submodules to use the Damn Vulnerable Kernel Module linux example</p></td>
 </tr>
 </tbody>
 </table>
@@ -345,23 +420,23 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>You can list available tags with</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>make deploy -- --list-tags
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>make<span class="w"> </span>deploy<span class="w"> </span>--<span class="w"> </span>--list-tags
 </pre></div>
 </div>
 </div>
 </section>
 <section id="ansible-galaxy-and-composability">
-<h2>Ansible Galaxy and composability<a class="headerlink" href="#ansible-galaxy-and-composability" title="Permalink to this heading">#</a></h2>
+<h2>Ansible Galaxy and composability<a class="headerlink" href="#ansible-galaxy-and-composability" title="Link to this heading">#</a></h2>
 <p>One of the reasons to rewrite kAFL’s deployment from scratching for the <a class="reference external" href="https://github.com/IntelLabs/kAFL/releases/tag/v0.5"><code class="docutils literal notranslate"><span class="pre">v0.5</span></code></a> release was to achieve a better composability.</p>
 <p>In fact, other projects at Intel are based on kAFL, like the <a class="reference external" href="https://github.com/intel/ccc-linux-guest-hardening">ccc-linux-guest-hardening</a> repo. And we expect the community to develop their own tooling and use cases based on kAFL.</p>
 <p>We wanted to make it as easy as possible to reuse the current kAFL deployment and cherry-pick the desired components. With this goal in mind, we leveraged a powerful feature of <em>Ansible</em>: <a class="reference external" href="https://galaxy.ansible.com/">Ansible Galaxy</a> to breakdown kAFL’s setup into modular <a class="reference external" href="https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html">roles</a>, and distribute them into a reusable <a class="reference external" href="https://docs.ansible.com/ansible/devel/dev_guide/developing_collections.html#developing-collections">collection</a>.</p>
 <section id="intellabs-kafl-ansible-collection">
-<h3>intellabs.kafl Ansible collection<a class="headerlink" href="#intellabs-kafl-ansible-collection" title="Permalink to this heading">#</a></h3>
+<h3>intellabs.kafl Ansible collection<a class="headerlink" href="#intellabs-kafl-ansible-collection" title="Link to this heading">#</a></h3>
 <p>The <a class="reference external" href="https://github.com/IntelLabs/kAFL/tree/master/deploy/intellabs/kafl"><code class="docutils literal notranslate"><span class="pre">intellabs.kafl</span></code></a> collection is available in the <a class="reference external" href="https://github.com/IntelLabs/kAFL/tree/master/deploy">📁<code class="docutils literal notranslate"><span class="pre">deploy</span></code></a> directory.</p>
 <p>It regroups all the essential components required to setup kAFL (kernel package, QEMU, libxdc, capstone, fuzzer frontend …).</p>
 <p>The roles are depending on each other, in such a way that including the <code class="docutils literal notranslate"><span class="pre">fuzzer</span></code> role will pull out the others:</p>
-<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="w">  </span><span class="nt">roles</span><span class="p">:</span><span class="w"></span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">role</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">intellabs.kafl.fuzzer</span><span class="w"></span>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="w">  </span><span class="nt">roles</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">role</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">intellabs.kafl.fuzzer</span>
 </pre></div>
 </div>
 <div class="mermaid">
@@ -373,7 +448,7 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
     qemu --&gt; libxdc
         </div></section>
 <section id="reusing-the-collection">
-<h3>Reusing the collection<a class="headerlink" href="#reusing-the-collection" title="Permalink to this heading">#</a></h3>
+<h3>Reusing the collection<a class="headerlink" href="#reusing-the-collection" title="Link to this heading">#</a></h3>
 <p><a class="reference external" href="https://github.com/IntelLabs/kAFL">kAFL</a> and <a class="reference external" href="https://github.com/intel/ccc-linux-guest-hardening">ccc-linux-guest-hardening</a> are sharing the same deployment for kAFL.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -388,11 +463,11 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
 <p class="admonition-title">Note</p>
 <p>The <a class="reference external" href="https://github.com/IntelLabs/kAFL/tree/master/deploy/intellabs/kafl"><code class="docutils literal notranslate"><span class="pre">intellabs.kafl</span></code></a> Ansible collection is not yet publicly distributed on the <a class="reference external" href="https://galaxy.ansible.com/">Ansible Galaxy</a> website.</p>
 <p>It can be referenced in your <a class="reference external" href="https://docs.ansible.com/ansible/latest/galaxy/user_guide.html#install-multiple-collections-with-a-requirements-file"><code class="docutils literal notranslate"><span class="pre">requirements.yml</span></code></a> via the git repository:</p>
-<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">collections</span><span class="p">:</span><span class="w"></span>
-<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">intellabs.kafl</span><span class="w"></span>
-<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">git+https://github.com/IntelLabs/kAFL#/deploy/intellabs/</span><span class="w"></span>
-<span class="w">    </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">git</span><span class="w"></span>
-<span class="w">    </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">master</span><span class="w"></span>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">collections</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">intellabs.kafl</span>
+<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">git+https://github.com/IntelLabs/kAFL#/deploy/intellabs/</span>
+<span class="w">    </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">git</span>
+<span class="w">    </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">master</span>
 </pre></div>
 </div>
 </div>
@@ -412,16 +487,16 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
                 </div>
                 <div class="title">kAFL/Nyx Hypercall API</div>
               </div>
-              <svg><use href="#svg-arrow-right"></use></svg>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="../tutorials/fuzzing_linux_kernel.html">
-              <svg><use href="#svg-arrow-right"></use></svg>
+          <a class="prev-page" href="fuzzer_configuration.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Fuzzing the Linux Kernel</div>
+                <div class="title">Fuzzer Configuration</div>
                 
               </div>
             </a>
@@ -429,7 +504,7 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
         <div class="bottom-of-page">
           <div class="left-details">
             <div class="copyright">
-                Copyright &#169; 2022, Steffen Schulz
+                Copyright &#169; 2022, Steffen Schulz - Mathieu Tarral
             </div>
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -438,7 +513,7 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
           </div>
           <div class="right-details">
             <div class="icons">
-              <a class="muted-link " href="https://github.com/Wenzel/kAFL" aria-label="GitHub">
+              <a class="muted-link " href="https://github.com/IntelLabs/kAFL" aria-label="GitHub">
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
                 </svg>
@@ -456,7 +531,7 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
       <div class="toc-sticky toc-scroll">
         <div class="toc-title-container">
           <span class="toc-title">
-            Contents
+            On this page
           </span>
         </div>
         <div class="toc-tree-container">
@@ -482,16 +557,14 @@ make deploy -- --extra-vars <span class="s1">&#39;{&quot;ansible_connection&quot
       
     </aside>
   </div>
-</div><script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
-    <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="../_static/doctools.js"></script>
-    <script src="../_static/scripts/furo.js"></script>
-    <script src="../_static/clipboard.min.js"></script>
-    <script src="../_static/copybutton.js"></script>
-    <script src="../_static/design-tabs.js"></script>
-    <script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</div><script src="../_static/documentation_options.js?v=980fab2a"></script>
+    <script src="../_static/doctools.js?v=888ff710"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=32e29ea5"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script src="https://unpkg.com/mermaid@10.2.0/dist/mermaid.min.js"></script>
     <script>mermaid.initialize({startOnLoad:true});</script>
     </body>
 </html>
