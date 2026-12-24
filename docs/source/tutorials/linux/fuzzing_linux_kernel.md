@@ -68,7 +68,7 @@ docker run \
         -e KAFL_CONFIG_FILE=/mnt/kafl.yaml \
         --user $(id -u):$(id -g) \
         --group-add $(getent group kvm | cut -d: -f3) \
-        intellabs/kafl \
+        ghcr.io/wenzel/kafl \
         fuzz \
         --purge \
         -w /mnt/workdir \
@@ -162,7 +162,7 @@ docker run \
         -v /dev/shm/kafl_$(id -un):/mnt/workdir \
         --user $(id -u):$(id -g) \
         --group-add $(getent group kvm | cut -d: -f3) \
-        intellabs/kafl \
+        ghcr.io/wenzel/kafl \
         gui \
         -w /mnt/workdir
 ```
@@ -208,7 +208,7 @@ docker run \
         -e KAFL_CONFIG_FILE=/mnt/kafl.yaml \
         --user $(id -u):$(id -g) \
         --group-add $(getent group kvm | cut -d: -f3) \
-        intellabs/kafl \
+        ghcr.io/wenzel/kafl \
         cov \
         -w /mnt/workdir \
         --input /mnt/workdir \

@@ -13,11 +13,8 @@ HW-assisted Feedback Fuzzer for x86 VMs
   <a href="https://github.com/IntelLabs/kAFL/releases">
     <img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/IntelLabs/kAFL">
   </a>
-  <a href="https://hub.docker.com/r/intellabs/kafl">
-    <img alt="Docker Image Version (latest by date)" src="https://img.shields.io/docker/v/intellabs/kafl?label=Docker%20Image">
-  </a>
-  <a href="https://hub.docker.com/r/intellabs/kafl">
-    <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/intellabs/kafl">
+  <a href="https://github.com/Wenzel/kAFL/pkgs/container/kafl">
+    <img alt="Docker Image" src="https://img.shields.io/badge/Docker%20Image-ghcr.io%2Fwenzel%2Fkafl-blue">
   </a>
   <a href="https://github.com/IntelLabs/kAFL/blob/master/LICENSE.md">
     <img alt="GitHub" src="https://img.shields.io/github/license/IntelLabs/kafl">
