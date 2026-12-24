@@ -3,7 +3,7 @@
 
 ARG baseimage=python:3.11-slim-bookworm
 FROM ${baseimage} as build
-ARG pyinstaller_version=6.1.0
+ARG pyinstaller_version=6.22.3
 
 WORKDIR /app
 COPY . .

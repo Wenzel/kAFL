@@ -24,7 +24,7 @@ kAFL's installation process will start by checking your processor's compatibilit
 
 kAFL userspace stack can be setup via 2 ways:
 - Our [`Ansible playbook`](#3-deploying-kafl--make-deploy) (**recommended**)
-- A prebuilt Docker image, which can be pulled from Dockerhub at [`intellabs/kafl:latest`](https://hub.docker.com/r/intellabs/kafl)
+- A prebuilt Docker image, which can be pulled from the GitHub Container Registry at [`ghcr.io/wenzel/kafl:latest`](https://github.com/Wenzel/kAFL/pkgs/container/kafl)
 
 :::{note}
 This Ansible playbook methods is recommended as it will give you a better understanding what gets installed, configured, and how.
@@ -164,10 +164,10 @@ $ kafl fuzz
 ~~~
 :::
 :::{tab-item} Docker image
-Let's pull the [`intellabs/kafl`](https://hub.docker.com/r/intellabs/kafl) image
+Let's pull the [`ghcr.io/wenzel/kafl`](https://github.com/Wenzel/kAFL/pkgs/container/kafl) image
 
 ~~~shell
-docker pull intellabs/kafl
+docker pull ghcr.io/wenzel/kafl
 ~~~
 
 And execute the `fuzz` subcommand !
@@ -178,9 +178,11 @@ docker run \
         --device /dev/kvm \
         --user $(id -u):$(id -g) \
         --group-add $(getent group kvm | cut -d: -f3) \
-        intellabs/kafl \
+        ghcr.io/wenzel/kafl \
         fuzz
 ~~~
+
+Without the kAFL kernel, add `--cap-add PERFMON`: Intel PT is then traced through `perf`, which Docker blocks by default.
 :::
 ::::
 
