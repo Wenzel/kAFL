@@ -13,7 +13,7 @@ cur_repo = Repo(str(Path(__file__).parent.parent.parent))
 project = 'kAFL'
 copyright = '2022, Steffen Schulz - Mathieu Tarral'
 author = 'Steffen Schulz'
-release = cur_repo.git.describe(abbrev=0)
+release = cur_repo.git.describe(abbrev=0, always=True)
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
